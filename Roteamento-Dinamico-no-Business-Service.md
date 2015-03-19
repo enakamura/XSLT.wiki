@@ -1,4 +1,5 @@
-No OSB usar nas actions de assign, opção expression > XSLT Resource
+Utilizar action de assign.
+Opção expression > XSLT Resource
 
 Utilizar as XSL:
 
